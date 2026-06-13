@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "react-router-dom": "^7.14.2"
+  },
+  "scripts": {
+    "dev": "concurrently \"cd backend && node index.js\" \"cd f && npm run dev\" \"cd ml && py app.py\""
+  }
+}
